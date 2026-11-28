@@ -19,19 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## Upstream attribution
-
-Content adapted from https://github.com/CloudAI-X/threejs-skills
-(also MIT-licensed). The original is a Claude/Anthropic-Markdown cheatsheet
-covering animation, fundamentals, geometry, lighting, materials, loading,
-interaction, postprocessing, shaders, and textures.
-
-This repository reorganises that content into the Hermes Agent skill format,
-adds When-To-Use / Common Pitfalls / Verification Checklist sections, and
-folds the ten upstream files into a single hub skill so a single description
-is paid per turn instead of ten.
-
-Original copyright: Copyright (c) 2026 CloudAI-X (https://github.com/CloudAI-X/threejs-skills, MIT).
