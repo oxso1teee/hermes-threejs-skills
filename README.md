@@ -45,4 +45,4 @@ It does NOT cover:
 
 - **Hermes Agent** — Nous Research, https://hermes-agent.nousresearch.com
 - **Upstream cheatsheet** — [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills), MIT-licensed.
-- **Maintained by** — [@oxso1teee](https://github.com/oxso1teee)
+- **Maintained by** — Sergey Puchkov ([@puchkovs](https://github.com/puchkovs); formerly `oxso1teee`)
