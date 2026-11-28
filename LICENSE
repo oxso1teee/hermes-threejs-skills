@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 oxso1teee
+Copyright (c) 2026 Sergey Puchkov
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -34,4 +34,4 @@ adds When-To-Use / Common Pitfalls / Verification Checklist sections, and
 folds the ten upstream files into a single hub skill so a single description
 is paid per turn instead of ten.
 
-Original copyright: (c) the CloudAI-X contributors, year per their repo.
+Original copyright: Copyright (c) 2026 CloudAI-X (https://github.com/CloudAI-X/threejs-skills, MIT).
